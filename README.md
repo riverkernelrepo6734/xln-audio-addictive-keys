@@ -74,3 +74,4 @@ It does. The upright bass library is a separate package fetched through the stan
 Addictive Keys is a product of Xln Audio. Windows is a trademark of Microsoft Corporation. Product names and logos referenced here belong to their respective owners. Feature availability can differ between the standalone application and the VST3 plugin target.
 
 <!-- m:8bb89a85ef -->
+
